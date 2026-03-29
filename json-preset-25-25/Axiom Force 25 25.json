@@ -1,0 +1,25 @@
+{
+  "name": "Axiom Force 25 25",
+  "version": "1.0",
+  "description": "Reduces Axiom Force stamina spent for Aerial Maneuver and Aerial Pull on the current Crimson Desert build.",
+  "author": "0xNobodyYT",
+  "patches": [
+    {
+      "game_file": "gamedata/skill.pabgb",
+      "changes": [
+        {
+          "offset": 509646,
+          "label": "Skill_Rope_AirPull (Aerial Pull) stamina spent",
+          "original": "6079fe",
+          "patched": "54a2ff"
+        },
+        {
+          "offset": 510134,
+          "label": "Skill_Rope_AirSwing (Aerial Maneuver) stamina spent",
+          "original": "6079fe",
+          "patched": "37a2ff"
+        }
+      ]
+    }
+  ]
+}
